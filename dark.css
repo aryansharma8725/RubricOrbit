@@ -1,0 +1,55 @@
+.stApp {
+        --ink: #eff8ff;
+        --muted: #aec9e0;
+        --blue: #64caff;
+        --paper: #10223e;
+        --line: #314e70;
+        --tint: #193454;
+
+        background: linear-gradient(
+            #08162b,
+            #102f51
+        );
+    }
+
+/* Orbit night contrast */
+.stApp [data-testid="stChatMessage"] [data-testid="stText"],
+.stApp [data-testid="stChatMessage"] [data-testid="stText"] * {
+    color:#f4f9ff!important;
+    -webkit-text-fill-color:#f4f9ff!important;
+}
+
+.stApp, [role="dialog"] {color-scheme:dark;color:#eff8ff}
+[role="dialog"] {--paper:#10223e;--ink:#eff8ff;--muted:#bfd3ea;--line:#385577;background:#10223e!important}
+:is(.stApp,[role="dialog"]) :is([data-testid="stMarkdownContainer"],[data-testid="stText"],[data-testid="stMetricValue"],[data-testid="stCaptionContainer"],summary,h1,h2,h3,h4,h5,h6,li,th,td,blockquote) {
+  color:#eff8ff!important;border-color:#436080!important;
+}
+:is(.stApp,[role="dialog"]) :is(li,td,th,blockquote) :is(strong,b,em,p) {color:inherit!important}
+:is(.stApp,[role="dialog"]) :is(th,[data-testid="stChatMessage"],summary:hover) {background:#193454!important}
+:is(.stApp,[role="dialog"]) td {background:#10223e!important}
+:is(.stApp,[role="dialog"]) :not(pre) > code:not(pre code) {background:#243f61!important;color:#c6ebff!important}
+:is(.stApp,[role="dialog"]) [data-testid="stMarkdownContainer"] a {color:#88d4ff!important}
+:is(.stApp,[role="dialog"]) [data-testid="stAlertContainer"] {
+  background:#153659!important;border:1px solid #3e6992!important;color:#eff8ff!important;
+}
+:is(.stApp,[role="dialog"]) [data-testid="stAlertContainer"]:has([data-testid="stAlertContentSuccess"]) {background:#103d39!important;border-color:#28736c!important}
+:is(.stApp,[role="dialog"]) [data-testid="stAlertContainer"]:has([data-testid="stAlertContentError"]) {background:#492434!important;border-color:#924861!important}
+:is(.stApp,[role="dialog"]) [data-testid="stAlertContainer"]:has([data-testid="stAlertContentWarning"]) {background:#463619!important;border-color:#87662c!important}
+[data-testid="stAlertContainer"] [data-testid="stMarkdownContainer"] p {color:#eff8ff!important}
+.stApp [data-testid="stBottom"],.stApp [data-testid="stBottom"] > div,
+.stApp [data-testid="stBottomBlockContainer"] {background:#091b32!important}
+.stApp [data-testid="stChatInput"] textarea { -webkit-text-fill-color:#eff8ff }
+.stApp [data-testid="stChatInput"] textarea::placeholder {-webkit-text-fill-color:#bfd3ea}
+[role="dialog"] :is(button,p,[data-testid="stDialogTitle"]) {color:#eff8ff!important}
+[role="dialog"] button {background:#193454!important;border-color:#436080!important}
+:is(.st-key-results,.st-key-expandedAnswer) pre {
+  padding-top:44px!important;
+  background:#101e32!important;
+  color:#eef5ff!important;
+}
+:is(.st-key-results,.st-key-expandedAnswer) pre .token.comment {color:#b7c6da!important}
+:is(.st-key-results,.st-key-expandedAnswer) pre :is(.keyword,.function,.class-name) {color:#84caff!important}
+:is(.st-key-results,.st-key-expandedAnswer) pre .string {color:#8ee8af!important}
+:is(.st-key-results,.st-key-expandedAnswer) [data-testid=stCode] :is(button,div:has(button)) {opacity:1!important;visibility:visible!important}
+:is(.st-key-results,.st-key-expandedAnswer) pre :is(.operator,.punctuation,.number) {color:#e0baff!important}
+:is(.st-key-results,.st-key-expandedAnswer) [data-testid=stCode] button {color:var(--ink)!important;background:var(--paper)!important}
